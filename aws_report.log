@@ -1,0 +1,28 @@
+--------------------------
+AWS USAGE REPORT
+Region: us-east-1
+Date :Wed Aug 27 12:12:01 UTC 2025
+--------------------------
+
+Ec2 Instance
+------------------------------------------------
+|               DescribeInstances              |
++----------------------+----------+------------+
+|          ID          |  State   |   Type     |
++----------------------+----------+------------+
+|  i-0833b0e86a73c5d38 |  running |  t2.micro  |
++----------------------+----------+------------+
+
+S3 Bucket
+2025-03-04 14:57:57 cf-templates-7x02fqfs4fzj-ap-south-1
+2025-03-04 15:35:42 cf-templates-vmv979bl84ax0-ap-south-1
+s3 bucket Size
+Bucket: cf-templates-7x02fqfs4fzj-ap-south-1 | Size: 1.9 KiB
+Bucket: cf-templates-vmv979bl84ax0-ap-south-1 | Size: 156 Bytes
+
+IAM User
+No IAM user Present           
+
+-------------------------
+Report Complete!
+-------------------------
